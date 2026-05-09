@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inserate - RoomInstant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Zum Hauptinhalt springen</a>
+  <header>
+    <h1>RoomInstant</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="listings.html">Inserate</a></li>
+        <li><a href="pricing.html">Preise</a></li>
+        <li><a href="about.html">Über uns</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+        <li><a href="license.html">Lizenz</a></li>
+        <li><a href="privacy.html">Datenschutz</a></li>
+        <li><a href="accessibility.html">Barrierefreiheit</a></li>
+        <li><a href="media-licenses.html">Medienlizenzen</a></li>
+        <li><a href="imprint.html">Impressum</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <h2>Unterkünfte entdecken</h2>
+      <p>Finden Sie die perfekte Unterkunft für Ihren Aufenthalt. Von gemütlichen Zimmern bis hin zu luxuriösen Häusern – alles an einem Ort.</p>
+    </section>
+    <section class="search-box">
+      <h3>Suchen und filtern</h3>
+      <form class="search-form">
+        <div>
+          <label for="search">Stadt oder Region</label>
+          <input type="text" id="search" name="search" placeholder="z.B. Wien, Salzburg">
+        </div>
+        <div>
+          <label for="type">Unterkunftsart</label>
+          <select id="type" name="type">
+            <option value="">Alle</option>
+            <option value="zimmer">Zimmer</option>
+            <option value="wohnung">Wohnung</option>
+            <option value="haus">Haus</option>
+          </select>
+        </div>
+        <div>
+          <label for="price">Preisbereich</label>
+          <select id="price" name="price">
+            <option value="">Alle</option>
+            <option value="0-50">0-50€</option>
+            <option value="50-100">50-100€</option>
+            <option value="100-200">100-200€</option>
+            <option value="200+">200€+</option>
+          </select>
+        </div>
+        <button type="submit">Suchen</button>
+      </form>
+    </section>
+    <section>
+      <h3>Verfügbare Unterkünfte</h3>
+      <div class="listings-grid">
+        <div class="card">
+          <img class="listing-image" src="images/room-vienna.jpg" alt="Gemütliches Zimmer in Wien">
+          <div class="card-content">
+            <h4 class="card-title">Gemütliches Zimmer in Wien</h4>
+            <p class="card-location">Wien, Österreich</p>
+            <p class="card-type">Zimmer</p>
+            <p class="card-description">Ein komfortables Zimmer im Herzen der Stadt mit Blick auf den Stephansdom.</p>
+            <p class="card-price">45€ pro Nacht</p>
+            <span class="badge">Neu</span>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card promoted">
+          <img class="listing-image" src="images/apartment-salzburg.jpg" alt="Moderne Wohnung in Salzburg">
+          <div class="card-content">
+            <h4 class="card-title">Moderne Wohnung in Salzburg</h4>
+            <p class="card-location">Salzburg, Österreich</p>
+            <p class="card-type">Wohnung</p>
+            <p class="card-description">Luxuriöse Wohnung mit Blick auf die Berge und allen Annehmlichkeiten.</p>
+            <p class="card-price">120€ pro Nacht</p>
+            <span class="badge">Beworben</span>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card">
+          <img class="listing-image" src="images/house-graz.jpg" alt="Familienhaus in Graz">
+          <div class="card-content">
+            <h4 class="card-title">Familienhaus in Graz</h4>
+            <p class="card-location">Graz, Österreich</p>
+            <p class="card-type">Haus</p>
+            <p class="card-description">Geräumiges Haus mit Garten, ideal für Familienurlaub.</p>
+            <p class="card-price">150€ pro Nacht</p>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card promoted">
+          <img class="listing-image" src="images/room-innsbruck.jpg" alt="Zimmer in Innsbruck">
+          <div class="card-content">
+            <h4 class="card-title">Stylisches Zimmer in Innsbruck</h4>
+            <p class="card-location">Innsbruck, Österreich</p>
+            <p class="card-type">Zimmer</p>
+            <p class="card-description">Modernes Zimmer nahe den Alpen mit allen Komforts.</p>
+            <p class="card-price">60€ pro Nacht</p>
+            <span class="badge">Beworben</span>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card">
+          <img class="listing-image" src="images/studio-linz.jpg" alt="Studio in Linz">
+          <div class="card-content">
+            <h4 class="card-title">Zentrale Wohnung in Linz</h4>
+            <p class="card-location">Linz, Österreich</p>
+            <p class="card-type">Wohnung</p>
+            <p class="card-description">Perfekt für Geschäftsreisende, zentral gelegen.</p>
+            <p class="card-price">80€ pro Nacht</p>
+            <span class="badge">Neu</span>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card">
+          <img class="listing-image" src="images/cabin-tyrol.jpg" alt="Hütte in Tirol">
+          <div class="card-content">
+            <h4 class="card-title">Landhaus in Tirol</h4>
+            <p class="card-location">Tirol, Österreich</p>
+            <p class="card-type">Haus</p>
+            <p class="card-description">Ruhiges Landhaus umgeben von Natur.</p>
+            <p class="card-price">100€ pro Nacht</p>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card promoted">
+          <img class="listing-image" src="images/apartment-klagenfurt.jpg" alt="Apartment in Klagenfurt">
+          <div class="card-content">
+            <h4 class="card-title">Budget-Zimmer in Wien</h4>
+            <p class="card-location">Wien, Österreich</p>
+            <p class="card-type">Zimmer</p>
+            <p class="card-description">Einfaches, sauberes Zimmer für Budget-Reisende.</p>
+            <p class="card-price">30€ pro Nacht</p>
+            <span class="badge">Beworben</span>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+        <div class="card">
+          <img class="listing-image" src="images/loft-vienna.jpg" alt="Loft in Wien">
+          <div class="card-content">
+            <h4 class="card-title">Luxus-Wohnung in Wien</h4>
+            <p class="card-location">Wien, Österreich</p>
+            <p class="card-type">Wohnung</p>
+            <p class="card-description">Hochwertige Wohnung mit allen Extras.</p>
+            <p class="card-price">200€ pro Nacht</p>
+            <span class="badge">Neu</span>
+            <button>Buchungsanfrage senden</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 RoomInstant Digital Solutions e.U. | <a href="imprint.html">Impressum</a> | <a href="privacy.html">Datenschutz</a></p>
+  </footer>
+</body>
+</html>
